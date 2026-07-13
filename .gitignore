@@ -1,0 +1,12 @@
+# Güvenlik için yoksayılacak dosyalar
+config.php
+
+# PHP Composer ve bağımlılıklar
+vendor/
+
+# Yüklenen dosyalar (Kullanıcı CV'leri vb.)
+uploads/
+
+# Mac ve İşletim Sistemi dosyaları
+.DS_Store
+Thumbs.db

@@ -1,0 +1,787 @@
+<!doctype html>
+<html lang="az">
+<head>
+        <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-7N1YKBBZL5"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+    
+      gtag('config', 'G-7N1YKBBZL5');
+    </script>
+
+
+
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+  <title>Avis - İşə Qəbul Forması | CV Göndər</title>
+  <meta name="description" content="Avis şirkətində karyera qurmaq üçün CV-nizi bizə göndərin. Vakansiyalar və iş imkanları üçün onlayn müraciət forması.">
+  <meta name="keywords" content="Avis, CV göndər, iş elanı, vakansiya, işə qəbul, karyera, iş tap, Azərbaycan">
+  <meta name="author" content="Avis Human Resources">
+  <meta name="robots" content="index, follow">
+
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://avis.az/"> 
+  <meta property="og:title" content="Avis - Karyera İmkanları">
+  <meta property="og:description" content="Komandamıza qoşulmaq üçün CV-nizi onlayn göndərin.">
+  <meta property="og:image" content="https://placehold.co/1200x630/d9042b/ffffff?text=Avis+Career">
+
+  <link rel="icon" type="image/png" href="avis-favicon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+  <style>
+    :root {
+      --primary-color: #d9042b;
+      --secondary-color: #b00322;
+      --bg-color: #f8f9fa;
+      --card-bg: #ffffff;
+    }
+
+    body { font-family: 'Inter', sans-serif; background-color: var(--bg-color); color: #333; }
+
+    /* Header */
+    .header-bar {
+      background: #ffffff;
+      padding: 15px 0;
+      margin-bottom: 30px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+      border-bottom: 1px solid #eaeaea;
+    }
+    .header-logo-img { height: 60px; width: auto; object-fit: contain; }
+    .header-text-small { font-size: 0.8rem; }
+    .header-text-title { font-size: 1rem; color: var(--primary-color); }
+
+    /* Card */
+    .form-card {
+      background: var(--card-bg);
+      border-radius: 16px;
+      box-shadow: 0 10px 40px rgba(0,0,0,0.03);
+      border: 1px solid #f0f0f0;
+      margin-bottom: 30px;
+    }
+    .form-section-title {
+      border-left: 5px solid var(--primary-color);
+      padding-left: 15px;
+      font-weight: 700;
+      color: var(--primary-color);
+      margin: 30px 0 20px 0;
+      font-size: 1.25rem;
+    }
+
+    /* Form Elements */
+    .form-label { font-weight: 500; font-size: 0.9rem; color: #555; margin-bottom: 6px; }
+    .form-control, .form-select {
+      border-radius: 8px; border: 1px solid #dee2e6; padding: 10px 15px; background-color: #fcfcfc;
+    }
+    .form-control:focus, .form-select:focus {
+      background-color: #fff; border-color: var(--primary-color); box-shadow: 0 0 0 4px rgba(217, 4, 43, 0.1);
+    }
+    .required-star { color: var(--primary-color); margin-left: 3px; font-weight: bold; }
+
+    /* Dynamic Box */
+    .dynamic-box {
+      background-color: #fffbfb; border: 1px solid #fce8eb; border-radius: 12px; padding: 20px;
+      margin-bottom: 20px; position: relative;
+    }
+    .remove-btn-wrapper { position: absolute; top: 10px; right: 10px; z-index: 10; }
+     
+    .btn-add-section {
+      border: 2px dashed #ffdce2; width: 100%; color: var(--primary-color); font-weight: 600; padding: 12px; background: transparent;
+    }
+    .btn-add-section:hover { background-color: #fff5f6; border-color: var(--primary-color); color: var(--secondary-color); }
+
+    /* Submit Button */
+    .submit-btn {
+      background: var(--primary-color); color: white; padding: 15px 40px; font-size: 1.1rem; border-radius: 50px; border: none; font-weight: 600;
+      box-shadow: 0 10px 20px rgba(217, 4, 43, 0.2); transition: all 0.3s;
+    }
+    .submit-btn:hover:not(:disabled) { background: var(--secondary-color); transform: translateY(-2px); box-shadow: 0 15px 25px rgba(217, 4, 43, 0.3); }
+    .submit-btn:disabled { background: #e0e0e0; color: #999; box-shadow: none; cursor: not-allowed; }
+
+    /* File Upload */
+    .file-upload-wrapper {
+      position: relative; height: 150px; border: 2px dashed #ced4da; border-radius: 12px;
+      display: flex; align-items: center; justify-content: center; text-align: center; background: #fafafa;
+    }
+    .file-upload-wrapper:hover { border-color: var(--primary-color); background: #fffbfb; }
+    .file-upload-input { position: absolute; width: 100%; height: 100%; opacity: 0; cursor: pointer; }
+
+    @media (max-width: 576px) {
+      .header-bar { padding: 12px 0; }
+      .header-logo-img { height: 40px; }
+      .dynamic-box { padding: 15px; padding-top: 40px; }
+      .form-section-title { font-size: 1.1rem; margin-top: 20px; }
+    }
+  </style>
+
+  <script>
+    window.onload = function() {
+      // 1. Kutuları oluştur
+      addEdu();
+      addLang();
+      addProg();
+      addJob();
+      addCourse();
+      applyConditionalRequirements();
+
+      // 2. Submit dinleyicisini ekle
+      const form = document.querySelector('form');
+      if (form) {
+        form.addEventListener('submit', function(event) {
+           
+          // Önce özel validasyonlar
+          if (!validateConditionalBeforeSubmit()) {
+            event.preventDefault();
+            event.stopPropagation();
+            return; 
+          }
+
+          // Sonra standart boş alan kontrolü
+          if (!form.checkValidity()) {
+            event.preventDefault();
+            event.stopPropagation();
+            
+            alert("Zəhmət olmasa, ulduzla (*) işarələnmiş bütün vacib xanaları doldurun.");
+
+            // Hataya kaydır
+            setTimeout(() => {
+                const firstError = form.querySelector(':invalid');
+                if (firstError) {
+                    firstError.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                    firstError.focus();
+                }
+            }, 100);
+          }
+
+          form.classList.add('was-validated');
+        }, false);
+      }
+
+      document.addEventListener('change', applyConditionalRequirements);
+      document.addEventListener('input', applyConditionalRequirements);
+    }
+      
+    // Dil Seçimləri üçün Məntiq
+    function addLang() {
+      const LANG_OPTIONS = ["Azərbaycan", "Rus", "İngilis", "Alman", "Ərəb", "Fransız", "Türk", "Çin", "Digər"];
+      const langs = document.getElementById('language-container');
+      const selected = Array.from(document.querySelectorAll('select[name="lang_name[]"]')).map(s => s.value);
+      
+      const options = LANG_OPTIONS.map(l => `<option${selected.includes(l)?' disabled':''}>${l}</option>`).join('');
+      
+      const box = document.createElement('div');
+      box.className = 'dynamic-box fade-in';
+      box.innerHTML = `
+        <div class="remove-btn-wrapper">
+             <button type="button" class="btn-close" aria-label="Sil" onclick="this.closest('.dynamic-box').remove();updateLangOptions()"></button>
+        </div>
+        <div class="row g-3">
+          <div class="col-12 col-md-3">
+            <label class="form-label">Dil</label>
+            <select name="lang_name[]" class="form-select" required onchange="updateLangOptions()">
+              <option value="">Seçin</option>
+              ${options}
+            </select>
+          </div>
+          <div class="col-4 col-md-3">
+            <label class="form-label">Oxuma</label>
+            <select name="lang_read[]" class="form-select">
+                <option value="">Seçin</option><option>Əla</option><option>Yaxşı</option><option>Orta</option><option>Zəif</option>
+            </select>
+          </div>
+          <div class="col-4 col-md-3">
+            <label class="form-label">Yazma</label>
+            <select name="lang_write[]" class="form-select">
+                <option value="">Seçin</option><option>Əla</option><option>Yaxşı</option><option>Orta</option><option>Zəif</option>
+            </select>
+          </div>
+          <div class="col-4 col-md-3">
+            <label class="form-label">Danışma</label>
+            <select name="lang_speak[]" class="form-select">
+                <option value="">Seçin</option><option>Əla</option><option>Yaxşı</option><option>Orta</option><option>Zəif</option>
+            </select>
+          </div>
+        </div>`;
+      langs.appendChild(box);
+      updateLangOptions();
+    }
+
+    function updateLangOptions() {
+      const selected = Array.from(document.querySelectorAll('select[name="lang_name[]"]')).map(s => s.value);
+      document.querySelectorAll('select[name="lang_name[]"]').forEach(select => {
+        Array.from(select.options).forEach(opt => {
+          if (opt.value && selected.includes(opt.value) && opt.value !== select.value) opt.disabled = true;
+          else opt.disabled = false;
+        });
+      });
+    }
+
+    // --- YENİLƏNMİŞ TƏHSİL FUNKSİYASI (MƏCBURİ XANALARLA) ---
+    function addEdu() {
+      const edus = document.getElementById('education-container');
+      const box = document.createElement('div');
+      box.className = 'dynamic-box fade-in';
+      box.innerHTML = `
+        <div class="remove-btn-wrapper">
+             <button type="button" class="btn-close" aria-label="Sil" onclick="this.closest('.dynamic-box').remove()"></button>
+        </div>
+        <div class="row g-3">
+          <div class="col-12 col-md-3">
+            <label class="form-label">Təhsil səviyyəsi <span class="required-star">*</span></label>
+            <select name="edu_level[]" class="form-select" required>
+              <option value="">Seçin</option>
+              <option>İbtidai</option>
+              <option>Orta ixtisas</option>
+              <option>Bakalavr</option>
+              <option>Magistr</option>
+            </select>
+          </div>
+          <div class="col-12 col-md-5">
+            <label class="form-label">Təhsil müəssisəsinin adı <span class="required-star">*</span></label>
+            <input type="text" name="edu_name[]" class="form-control" required>
+          </div>
+          <div class="col-6 col-md-2">
+             <label class="form-label">Daxil olduğu il <span class="required-star">*</span></label>
+             <input type="number" name="edu_start[]" class="form-control" required placeholder="yyyy">
+          </div>
+          <div class="col-6 col-md-2">
+             <label class="form-label">Bitirdiyi il <span class="required-star">*</span></label>
+             <input type="number" name="edu_end[]" class="form-control" required placeholder="yyyy">
+          </div>
+          <div class="col-12">
+             <label class="form-label">Fakültə (ixtisas) <span class="required-star">*</span></label>
+             <input type="text" name="edu_faculty[]" class="form-control" required>
+          </div>
+        </div>`;
+      edus.appendChild(box);
+    }
+
+function addProg() {
+  const PROG_OPTIONS = [
+    "Microsoft Excel",
+    "Microsoft Word", 
+    "Microsoft PowerPoint",
+    "Microsoft Outlook",
+    "Photoshop",
+    "CorelDRAW",
+    "Google Sheets",
+    "Digər (özünüz yazın)"
+  ];
+  
+  const progs = document.getElementById('program-container');
+  const selected = Array.from(document.querySelectorAll('select[name="prog_name[]"]')).map(s => s.value);
+  
+  const options = PROG_OPTIONS.map(p => 
+    `<option value="${p}"${selected.includes(p) ? ' disabled' : ''}>${p}</option>`
+  ).join('');
+  
+  const box = document.createElement('div');
+  box.className = 'dynamic-box fade-in';
+  box.innerHTML = `
+    <div class="remove-btn-wrapper">
+         <button type="button" class="btn-close" aria-label="Sil" onclick="this.closest('.dynamic-box').remove();updateProgOptions()"></button>
+    </div>
+    <div class="row g-3 align-items-end">
+      <div class="col-7 col-md-8">
+         <label class="form-label">Proqram</label>
+         <select name="prog_select[]" class="form-select prog-select" required onchange="toggleProgCustomInput(this);updateProgOptions()">
+           <option value="">Seçin</option>
+           ${options}
+         </select>
+         <input type="text" name="prog_name[]" class="form-control mt-2 prog-custom-input" style="display:none;" placeholder="Proqram adını yazın...">
+      </div>
+      <div class="col-5 col-md-4">
+        <label class="form-label">Səviyyə</label>
+        <select name="prog_level[]" class="form-select">
+          <option value="">Seçin</option>
+          <option>Kafi</option>
+          <option>Yaxşı</option>
+          <option>Əla</option>
+        </select>
+      </div>
+    </div>`;
+  progs.appendChild(box);
+  updateProgOptions();
+}
+
+function toggleProgCustomInput(selectElement) {
+  const box = selectElement.closest('.dynamic-box');
+  const customInput = box.querySelector('.prog-custom-input');
+  const hiddenName = box.querySelector('input[name="prog_name[]"]');
+  
+  if (selectElement.value === "Digər (özünüz yazın)") {
+    // "Digər" seçildiyse input göster
+    customInput.style.display = 'block';
+    customInput.required = true;
+    selectElement.removeAttribute('name'); // Select'in name'ini kaldır
+  } else {
+    // Dropdown'dan seçim yapıldıysa
+    customInput.style.display = 'none';
+    customInput.required = false;
+    customInput.value = '';
+    
+    // Select'in değerini hidden input'a aktar
+    if (!selectElement.hasAttribute('name')) {
+      selectElement.setAttribute('name', 'prog_select[]');
+    }
+    hiddenName.value = selectElement.value;
+  }
+}
+
+function updateProgOptions() {
+  const selected = Array.from(document.querySelectorAll('select.prog-select')).map(s => s.value);
+  document.querySelectorAll('select.prog-select').forEach(select => {
+    Array.from(select.options).forEach(opt => {
+      if (opt.value && opt.value !== "Digər (özünüz yazın)" && selected.includes(opt.value) && opt.value !== select.value) {
+        opt.disabled = true;
+      } else {
+        opt.disabled = false;
+      }
+    });
+  });
+}
+
+    function addJob() {
+      const jobs = document.getElementById('job-container');
+      const box = document.createElement('div');
+      box.className = 'dynamic-box fade-in';
+      box.innerHTML = `
+        <div class="remove-btn-wrapper">
+             <button type="button" class="btn-close" aria-label="Sil" onclick="this.closest('.dynamic-box').remove()"></button>
+        </div>
+        <div class="row g-3">
+          <div class="col-12">
+            <label class="form-label">Müəssisənin adı</label>
+            <input type="text" class="form-control fw-bold" name="job_company[]" placeholder="Müəssisənin tam adı">
+          </div>
+          <div class="col-6 col-md-3">
+             <label class="form-label">Başlama</label>
+             <div class="input-group">
+                <input type="text" class="form-control" name="job_start_month[]" maxlength="2" placeholder="mm">
+                <input type="number" class="form-control" name="job_start_year[]" placeholder="yyyy">
+             </div>
+          </div>
+          <div class="col-6 col-md-3">
+             <label class="form-label">Bitmə</label>
+             <div class="input-group">
+                <input type="text" class="form-control" name="job_end_month[]" maxlength="2" placeholder="mm">
+                <input type="number" class="form-control" name="job_end_year[]" placeholder="yyyy">
+             </div>
+          </div>
+          <div class="col-12 col-md-6">
+            <label class="form-label">Vəzifə</label>
+            <textarea class="form-control" name="job_title[]" rows="1" placeholder="Vəzifəniz"></textarea>
+          </div>
+          <div class="col-12">
+            <label class="form-label">Ayrılma səbəbi</label>
+            <textarea class="form-control" name="job_reason[]" rows="2" placeholder="Ayrılma səbəbi"></textarea>
+          </div>
+        </div>
+      `;
+      jobs.appendChild(box);
+    }
+
+    function addCourse() {
+      const courses = document.getElementById('course-container');
+      const box = document.createElement('div');
+      box.className = 'dynamic-box fade-in';
+      box.innerHTML = `
+        <div class="remove-btn-wrapper">
+             <button type="button" class="btn-close" aria-label="Sil" onclick="this.closest('.dynamic-box').remove()"></button>
+        </div>
+        <div class="row g-3 align-items-end">
+          <div class="col-12 col-md-6">
+            <label class="form-label">Təlim, məşğuliyyət və kursun adı</label>
+            <input type="text" name="course_name[]" class="form-control">
+          </div>
+          <div class="col-6 col-md-3">
+             <label class="form-label">Başlama</label>
+             <div class="input-group">
+                <input type="text" name="course_start_month[]" class="form-control" maxlength="2" placeholder="mm">
+                <input type="number" name="course_start_year[]" class="form-control" placeholder="yyyy">
+             </div>
+          </div>
+          <div class="col-6 col-md-3">
+             <label class="form-label">Bitmə</label>
+             <div class="input-group">
+                <input type="text" name="course_end_month[]" class="form-control" maxlength="2" placeholder="mm">
+                <input type="number" name="course_end_year[]" class="form-control" placeholder="yyyy">
+             </div>
+          </div>
+        </div>
+      `;
+      courses.appendChild(box);
+    }
+
+    // Validasiya Məntiqi
+    function applyConditionalRequirements() {
+      const langNames = document.querySelectorAll('select[name="lang_name[]"]');
+      const langReads = document.querySelectorAll('select[name="lang_read[]"]');
+      const langWrites = document.querySelectorAll('select[name="lang_write[]"]');
+      const langSpeaks = document.querySelectorAll('select[name="lang_speak[]"]');
+      for (let i = 0; i < langNames.length; i++) {
+        const hasName = (langNames[i].value || '').trim() !== '';
+        [langReads[i], langWrites[i], langSpeaks[i]].forEach(sel => {
+          if (sel) sel.required = hasName;
+        });
+      }
+
+      const progNames = document.querySelectorAll('input[name="prog_name[]"]');
+      const progLevels = document.querySelectorAll('select[name="prog_level[]"]');
+      for (let i = 0; i < progNames.length; i++) {
+        const hasProg = (progNames[i].value || '').trim() !== '';
+        if (progLevels[i]) progLevels[i].required = hasProg;
+      }
+    }
+
+    function validateConditionalBeforeSubmit() {
+      applyConditionalRequirements();
+
+      const langNames = document.querySelectorAll('select[name="lang_name[]"]');
+      const langReads = document.querySelectorAll('select[name="lang_read[]"]');
+      const langWrites = document.querySelectorAll('select[name="lang_write[]"]');
+      const langSpeaks = document.querySelectorAll('select[name="lang_speak[]"]');
+      for (let i = 0; i < langNames.length; i++) {
+        const nameVal = (langNames[i].value || '').trim();
+        const r = (langReads[i]?.value || '').trim();
+        const w = (langWrites[i]?.value || '').trim();
+        const s = (langSpeaks[i]?.value || '').trim();
+        if (nameVal !== '' && (r === '' || w === '' || s === '')) {
+          alert('Dil seçmisinizsə, oxuma, yazma və danışma səviyyələrini seçin.');
+          (langReads[i] && r === '' ? langReads[i] : langWrites[i] && w === '' ? langWrites[i] : langSpeaks[i])?.focus();
+          return false;
+        }
+      }
+
+      const progNames = document.querySelectorAll('input[name="prog_name[]"]');
+      const progLevels = document.querySelectorAll('select[name="prog_level[]"]');
+      for (let i = 0; i < progNames.length; i++) {
+        const pn = (progNames[i].value || '').trim();
+        const pl = (progLevels[i]?.value || '').trim();
+        if (pn !== '' && pl === '') {
+          alert('Proqram adı daxil etmisinizsə, səviyyəni seçin.');
+          progLevels[i]?.focus();
+          return false;
+        }
+      }
+      return true;
+    }
+     
+    // Preview File
+    function previewFile(input) {
+    const textDiv = document.getElementById('file-preview-text');
+    if (input.files && input.files[0]) {
+        const file = input.files[0];
+        
+        // Resim kontrolü
+        if (file.type.startsWith('image/')) {
+            const reader = new FileReader();
+            reader.onload = function(e) {
+                textDiv.innerHTML = `
+                    <div style="width: 100%; height: 100%; display: flex; align-items: center; justify-content: center;">
+                        <img src="${e.target.result}" style="max-width: 100%; max-height: 140px; border-radius: 8px; object-fit: contain;">
+                    </div>
+                `;
+            };
+            reader.readAsDataURL(file);
+        } else {
+            textDiv.innerHTML = `<i class="bi bi-check-circle-fill text-success fs-2 d-block mb-2"></i> ${file.name}`;
+        }
+    }
+}
+  </script>
+</head>
+<body>
+
+  <header class="header-bar sticky-top">
+    <div class="container d-flex justify-content-between align-items-center">
+      <a href="#" class="d-flex align-items-center text-decoration-none">
+        <img src="avis tibbi market ai.png" alt="Avis Tibbi Market Logo" class="header-logo-img" >
+      </a>
+      <div class="text-end">
+        <small class="d-block text-muted header-text-small">İşə Qəbul Portalı</small>
+        <span class="fw-bold header-text-title">CV Göndər</span>
+      </div>
+    </div>
+  </header>
+
+  <div class="container py-4 pb-5">
+    <div class="row justify-content-center">
+      <div class="col-12 col-lg-11">
+        
+        <form action="submit_cv.php" method="POST" enctype="multipart/form-data" class="needs-validation" novalidate>
+          <div class="form-card p-4 p-md-5">
+            
+            <div class="text-center mb-5">
+              <h2 class="fw-bold text-dark">Şəxsi Məlumatlar</h2>
+              <p class="text-muted">İş üçün müraciət anketi (CV)</p>
+            </div>
+
+            <div class="mb-4">
+                <label class="form-label">Fotonuz <span class="required-star">*</span></label>
+                <div class="file-upload-wrapper">
+                    <input type="file" class="file-upload-input" name="photo" accept="image/*" required onchange="previewFile(this)">
+                    <div class="text-secondary" id="file-preview-text">
+                        <i class="bi bi-cloud-arrow-up fs-2 d-block mb-2" style="color: var(--primary-color);"></i>
+                        Şəkli bura yükləyin və ya klikləyin
+                    </div>
+                </div>
+            </div>
+
+            <div class="row g-3">
+              <div class="col-12 col-md-4">
+                <label class="form-label">Ad <span class="required-star">*</span></label>
+                <input type="text" class="form-control" name="ad" required>
+              </div>
+              <div class="col-12 col-md-4">
+                <label class="form-label">Soyad <span class="required-star">*</span></label>
+                <input type="text" class="form-control" name="soyad" required>
+              </div>
+              <div class="col-12 col-md-4">
+                <label class="form-label">Ata adı <span class="required-star">*</span></label>
+                <input type="text" class="form-control" name="ata_adi" required>
+              </div>
+            </div>
+
+            <div class="row g-3 mt-1">
+              <div class="col-12 col-md-3">
+                <label class="form-label">Vətəndaşlıq <span class="required-star">*</span></label>
+                <select class="form-select" name="citizenship" required>
+                  <option value="">Seçin</option>
+                  <option value="Azərbaycan">Azərbaycan</option>
+                  <option value="Türkiyə">Türkiyə</option>
+                  <option value="Rusiya">Rusiya</option>
+                  <option value="ABŞ">ABŞ</option>
+                  <option value="Almaniya">Almaniya</option>
+                  <option value="Gürcüstan">Gürcüstan</option>
+                  <option value="İngiltərə">İngiltərə</option>
+                  <option value="Fransa">Fransa</option>
+                  <option value="Ukrayna">Ukrayna</option>
+                  <option value="Qazaxıstan">Qazaxıstan</option>
+                  <option value="Digər">Digər</option>
+                </select>
+              </div>
+              
+              <div class="col-12 col-md-3">
+                <label class="form-label">Anadan olduğu yer <span class="required-star">*</span></label>
+                <select class="form-select" name="birthplace" required>
+                    <option value="">Seçin</option>
+                    <option value="Bakı">Bakı</option>
+                    <option value="Abşeron">Abşeron</option>
+                    <option value="Ağcabədi">Ağcabədi</option>
+                    <option value="Ağdam">Ağdam</option>
+                    <option value="Ağdaş">Ağdaş</option>
+                    <option value="Ağstafa">Ağstafa</option>
+                    <option value="Ağsu">Ağsu</option>
+                    <option value="Astara">Astara</option>
+                    <option value="Balakən">Balakən</option>
+                    <option value="Bərdə">Bərdə</option>
+                    <option value="Beyləqan">Beyləqan</option>
+                    <option value="Biləsuvar">Biləsuvar</option>
+                    <option value="Cəbrayıl">Cəbrayıl</option>
+                    <option value="Cəlilabad">Cəlilabad</option>
+                    <option value="Daşkəsən">Daşkəsən</option>
+                    <option value="Füzuli">Füzuli</option>
+                    <option value="Gədəbəy">Gədəbəy</option>
+                    <option value="Gəncə">Gəncə</option>
+                    <option value="Goranboy">Goranboy</option>
+                    <option value="Göyçay">Göyçay</option>
+                    <option value="Göygöl">Göygöl</option>
+                    <option value="Hacıqabul">Hacıqabul</option>
+                    <option value="Xaçmaz">Xaçmaz</option>
+                    <option value="Xankəndi">Xankəndi</option>
+                    <option value="Xızı">Xızı</option>
+                    <option value="Xocalı">Xocalı</option>
+                    <option value="Xocavənd">Xocavənd</option>
+                    <option value="İmişli">İmişli</option>
+                    <option value="İsmayıllı">İsmayıllı</option>
+                    <option value="Kəlbəcər">Kəlbəcər</option>
+                    <option value="Kürdəmir">Kürdəmir</option>
+                    <option value="Qax">Qax</option>
+                    <option value="Qazax">Qazax</option>
+                    <option value="Qəbələ">Qəbələ</option>
+                    <option value="Qobustan">Qobustan</option>
+                    <option value="Quba">Quba</option>
+                    <option value="Qubadlı">Qubadlı</option>
+                    <option value="Qusar">Qusar</option>
+                    <option value="Laçın">Laçın</option>
+                    <option value="Lənkəran">Lənkəran</option>
+                    <option value="Lerik">Lerik</option>
+                    <option value="Masallı">Masallı</option>
+                    <option value="Mingəçevir">Mingəçevir</option>
+                    <option value="Naftalan">Naftalan</option>
+                    <option value="Naxçıvan MR">Naxçıvan MR</option>
+                    <option value="Neftçala">Neftçala</option>
+                    <option value="Oğuz">Oğuz</option>
+                    <option value="Saatlı">Saatlı</option>
+                    <option value="Sabirabad">Sabirabad</option>
+                    <option value="Salyan">Salyan</option>
+                    <option value="Samux">Samux</option>
+                    <option value="Şabran">Şabran</option>
+                    <option value="Şəki">Şəki</option>
+                    <option value="Şamaxı">Şamaxı</option>
+                    <option value="Şəmkir">Şəmkir</option>
+                    <option value="Şirvan">Şirvan</option>
+                    <option value="Siyəzən">Siyəzən</option>
+                    <option value="Sumqayıt">Sumqayıt</option>
+                    <option value="Şuşa">Şuşa</option>
+                    <option value="Tərtər">Tərtər</option>
+                    <option value="Tovuz">Tovuz</option>
+                    <option value="Ucar">Ucar</option>
+                    <option value="Yardımlı">Yardımlı</option>
+                    <option value="Yevlax">Yevlax</option>
+                    <option value="Zaqatala">Zaqatala</option>
+                    <option value="Zəngilan">Zəngilan</option>
+                    <option value="Zərdab">Zərdab</option>
+                    <option value="Digər">Digər (Xarici Ölkə)</option>
+                </select>
+              </div>
+              
+              <div class="col-12 col-md-3">
+                <label class="form-label">Təvəllüd <span class="required-star">*</span></label>
+                <input type="date" class="form-control" name="birthdate" required pattern="\d{4}-\d{2}-\d{2}">
+              </div>
+              <div class="col-12 col-md-3">
+                <label class="form-label">Cinsiyyət <span class="required-star">*</span></label>
+                <select class="form-select" name="gender" required>
+                      <option value="">Seçin</option>
+                      <option value="Kişi">Kişi</option>
+                      <option value="Qadın">Qadın</option>
+                </select>
+              </div>
+            </div>
+            
+            <div class="row g-3 mt-1">
+                 <div class="col-12">
+                    <label class="form-label">Qeydiyyat ünvanı</label>
+                    <input type="text" class="form-control" name="reg_address">
+                 </div>
+            </div>
+
+            <h4 class="form-section-title">Əlaqə və Digər</h4>
+            <div class="row g-3">
+              <div class="col-12">
+                <label class="form-label">Hal-hazırda yaşadığınız ünvan <span class="required-star">*</span></label>
+                <textarea class="form-control" name="live_address" rows="2" placeholder="Ünvanınızı tam daxil edin" required></textarea>
+              </div>
+              <div class="col-12 col-md-6">
+                <label class="form-label">Mobil <span class="required-star">*</span></label>
+                <div class="input-group">
+                    <span class="input-group-text bg-light border-end-0"><i class="bi bi-telephone"></i></span>
+                    <input type="tel" class="form-control border-start-0 ps-0" name="phone_mobile" placeholder="+994 XX XXX XX XX" required pattern="^[0-9+ ]{8,20}$">
+                </div>
+              </div>
+              <div class="col-12 col-md-6">
+                <label class="form-label">E-poçt <span class="required-star">*</span></label>
+                <div class="input-group">
+                    <span class="input-group-text bg-light border-end-0"><i class="bi bi-envelope"></i></span>
+                    <input type="email" class="form-control border-start-0 ps-0" name="email" required>
+                </div>
+              </div>
+              
+              <div class="col-12 col-md-6">
+                <label class="form-label">Ailə vəziyyəti</label>
+                <select class="form-select" name="family_status">
+                  <option>Evli</option>
+                  <option>Evli deyiləm</option>
+                </select>
+              </div>
+              <div class="col-12 col-md-6">
+                <label class="form-label">Hərbi status</label>
+                <select class="form-select" name="military_status">
+                  <option>Bitirdim</option>
+                  <option>Azad</option>
+                  <option>Möhlətli</option>
+                </select>
+              </div>
+            </div>
+
+            <h4 class="form-section-title">Vakansiya Məlumatları</h4>
+            <div class="row g-3">
+               <div class="col-12 col-md-4">
+                 <label class="form-label">İddia etdiyiniz vəzifə <span class="required-star">*</span></label>
+                 <input type="text" class="form-control" name="apply_title" required>
+               </div>
+               <div class="col-12 col-md-4">
+                 <label class="form-label">İş günü forması <span class="required-star">*</span></label>
+                 <select class="form-select" name="work_type" required>
+                   <option value="">Seçin</option>
+                   <option>Tam</option>
+                   <option>Yarım</option>
+                 </select>
+               </div>
+               <div class="col-12 col-md-4">
+                 <label class="form-label">Minimal əmək haqqı</label>
+                 <input type="number" class="form-control" name="salary_min">
+               </div>
+            </div>
+
+            <h4 class="form-section-title">Təhsil <span class="required-star">*</span></h4>
+            <div id="education-container"></div>
+            <button type="button" class="btn btn-add-section btn-sm mb-3" onclick="addEdu()">+ Təhsil əlavə et</button>
+
+            <h4 class="form-section-title">Xarici dillər</h4>
+            <div id="language-container"></div>
+            <button type="button" class="btn btn-add-section btn-sm mb-3" onclick="addLang()">+ Dil əlavə et</button>
+
+            <h4 class="form-section-title">Kompyuter bilikləri</h4>
+            <div id="program-container"></div>
+            <button type="button" class="btn btn-add-section btn-sm mb-3" onclick="addProg()">+ Proqram əlavə et</button>
+
+            <h4 class="form-section-title">İş fəaliyyəti</h4>
+            <div id="job-container"></div>
+            <button type="button" class="btn btn-add-section btn-sm mb-3" onclick="addJob()">+ İş əlavə et</button>
+
+            <h4 class="form-section-title">Təlim, məşğuliyyət və kurslar</h4>
+            <div id="course-container"></div>
+            <button type="button" class="btn btn-add-section btn-sm mb-3" onclick="addCourse()">+ Kurs əlavə et</button>
+
+            <h4 class="form-section-title">Hobbilər</h4>
+            <div class="mb-4">
+              <label class="form-label">Hobbiləriniz və ya sevdiyiniz məşğuliyyətlər</label>
+              <textarea class="form-control" name="hobbies" rows="2"></textarea>
+            </div>
+
+            <div class="text-center pt-3 border-top">
+              <button type="submit" id="submitBtn" class="submit-btn">Göndər</button>
+            </div>
+
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <footer class="text-center py-4 text-muted small border-top bg-white">
+    &copy; <script>document.write(new Date().getFullYear())</script> Avis Tibbi Market. Bütün hüquqlar qorunur.
+  </footer>
+   
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  
+  
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=105785005', 'ym');
+
+    ym(105785005, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", accurateTrackBounce:true, trackLinks:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/105785005" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+
+
+
+  
+</body>
+</html>
